@@ -1,0 +1,11 @@
+Found a 7 line (52 tokens) duplication in the following files: 
+Starting at line 85 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-calisesi-elia-restaurantmanager/Restaurant/src/Gui/MenuGui.java
+Starting at line 94 of /home/danysk/Dropbox/Didattica/2016-17/Programmazione ad Oggetti/Progetti/oop16-calisesi-elia-restaurantmanager/Restaurant/src/Gui/TableGui.java
+
+					try {
+						JDialog jd = new JDialog();
+						jd.setLocationRelativeTo(jf);
+						jd.setSize(new Dimension(150,100));
+						JComboBox<String> cb = new JComboBox<>();
+						cb.setSize(cb.getPreferredSize());
+						for (MenuItem item : m.getMenu()) {

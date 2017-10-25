@@ -1,0 +1,199 @@
+Violated encapsulation: 0
+
+Poor design: 3
+src/Test.java:21:	The String literal "Primo" appears 5 times in this file; the first occurrence is on line 21
+src/Test.java:22:	The String literal "Secondo" appears 5 times in this file; the first occurrence is on line 22
+src/Test.java:23:	The String literal "Dolce" appears 6 times in this file; the first occurrence is on line 23
+
+Very bad code practices and potential bugs: 2
+src/Gui/TableGui.java:135:	An operation on an Immutable object (String, BigDecimal or BigInteger) wont change the object itself
+src/menu/MenuImpl.java:22:	Overridable method 'getMenu' called during object construction
+
+Bad exception handling: 0
+
+Portability issues: 0
+
+Bad naming: 5
+src/Gui/Lounge.java:1:	Package name contains upper case characters
+src/Gui/MenuGui.java:1:	Package name contains upper case characters
+src/Gui/MenuItemGui.java:1:	Package name contains upper case characters
+src/Gui/TableGui.java:1:	Package name contains upper case characters
+src/Gui/TableGui.java:37:	Variables that are final and static should be all capitals, 'columnName' is not all capitals.
+
+Bad code practices: 6
+src/Gui/Lounge.java:231:	Avoid using if statements without curly braces
+src/Gui/MenuGui.java:27:	Avoid using implementation types like 'LinkedList'; use the interface instead
+src/Gui/MenuGui.java:171:	Avoid using if statements without curly braces
+src/menu/MenuImpl.java:80:	Avoid assignments in operands
+src/tables/TableImpl.java:200:	Avoid assignments in operands
+src/tables/TableImpl.java:213:	Avoid assignments in operands
+
+Magic numbers: 0
+
+Use modern Java: 0
+
+Performance and resource waste: 2
+src/Gui/TableGui.java:41:	Avoid using redundant field initializer for 'disc'
+src/tables/TableImpl.java:49:	Avoid using redundant field initializer for 'count'
+
+Potentially dangerous side effects: 0
+
+Use final: 113
+src/Gui/Lounge.java:34:	Private field 'c' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/Lounge.java:37:	Private field 'tables' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/Lounge.java:49:	Local variable 'jf' could be declared final
+src/Gui/Lounge.java:52:	Local variable 'jp' could be declared final
+src/Gui/Lounge.java:53:	Local variable 'gd' could be declared final
+src/Gui/Lounge.java:56:	Local variable 'jbar' could be declared final
+src/Gui/Lounge.java:57:	Local variable 'menuFile' could be declared final
+src/Gui/Lounge.java:58:	Local variable 'menu' could be declared final
+src/Gui/Lounge.java:59:	Local variable 'resName' could be declared final
+src/Gui/Lounge.java:60:	Local variable 'table' could be declared final
+src/Gui/Lounge.java:61:	Local variable 'nTable' could be declared final
+src/Gui/Lounge.java:62:	Local variable 'colorTable' could be declared final
+src/Gui/Lounge.java:63:	Local variable 'g' could be declared final
+src/Gui/Lounge.java:64:	Local variable 'y' could be declared final
+src/Gui/Lounge.java:65:	Local variable 'c' could be declared final
+src/Gui/Lounge.java:66:	Local variable 'd' could be declared final
+src/Gui/Lounge.java:71:	Local variable 'bg' could be declared final
+src/Gui/Lounge.java:77:	Local variable 'exit' could be declared final
+src/Gui/Lounge.java:88:	Local variable 'b' could be declared final
+src/Gui/Lounge.java:105:	Local variable 'b' could be declared final
+src/Gui/Lounge.java:143:	Parameter 'e' is not assigned and could be declared final
+src/Gui/Lounge.java:152:	Local variable 'jd' could be declared final
+src/Gui/Lounge.java:153:	Local variable 'jTe' could be declared final
+src/Gui/Lounge.java:154:	Local variable 'jTe2' could be declared final
+src/Gui/Lounge.java:155:	Local variable 'jTe3' could be declared final
+src/Gui/Lounge.java:156:	Local variable 'jTe4' could be declared final
+src/Gui/Lounge.java:157:	Local variable 'grid' could be declared final
+src/Gui/Lounge.java:164:	Local variable 'jok' could be declared final
+src/Gui/Lounge.java:174:	Local variable 's' could be declared final
+src/Gui/Lounge.java:200:	Local variable 'ans' could be declared final
+src/Gui/Lounge.java:217:	Local variable 'jbutt' could be declared final
+src/Gui/Lounge.java:230:	Local variable 'b' could be declared final
+src/Gui/Lounge.java:236:	Parameter 'args' is not assigned and could be declared final
+src/Gui/MenuGui.java:28:	Private field 'm' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/MenuGui.java:32:	Local variable 'jf' could be declared final
+src/Gui/MenuGui.java:33:	Local variable 'bl' could be declared final
+src/Gui/MenuGui.java:38:	Local variable 'pLeft' could be declared final
+src/Gui/MenuGui.java:39:	Local variable 'pRight' could be declared final
+src/Gui/MenuGui.java:42:	Local variable 'b' could be declared final
+src/Gui/MenuGui.java:46:	Local variable 'add' could be declared final
+src/Gui/MenuGui.java:50:	Local variable 'ans1' could be declared final
+src/Gui/MenuGui.java:60:	Local variable 'b' could be declared final
+src/Gui/MenuGui.java:79:	Local variable 'remove' could be declared final
+src/Gui/MenuGui.java:86:	Local variable 'jd' could be declared final
+src/Gui/MenuGui.java:89:	Local variable 'cb' could be declared final
+src/Gui/MenuGui.java:91:	Local variable 'item' could be declared final
+src/Gui/MenuGui.java:96:	Parameter 'arg0' is not assigned and could be declared final
+src/Gui/MenuGui.java:98:	Local variable 'ans' could be declared final
+src/Gui/MenuGui.java:106:	Local variable 'b' could be declared final
+src/Gui/MenuGui.java:147:	Local variable 'n' could be declared final
+src/Gui/MenuGui.java:170:	Local variable 'mi' could be declared final
+src/Gui/MenuGui.java:174:	Local variable 'butt' could be declared final
+src/Gui/MenuItemGui.java:19:	Local variable 'jf' could be declared final
+src/Gui/MenuItemGui.java:21:	Local variable 'jp' could be declared final
+src/Gui/MenuItemGui.java:23:	Local variable 'jl' could be declared final
+src/Gui/MenuItemGui.java:24:	Local variable 'lp' could be declared final
+src/Gui/MenuItemGui.java:25:	Local variable 'jt' could be declared final
+src/Gui/MenuItemGui.java:31:	Local variable 'b' could be declared final
+src/Gui/TableGui.java:38:	Private field 'menu' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/TableGui.java:39:	Private field 'm' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/TableGui.java:40:	Private field 'tbl' could be made final; it is only initialized in the declaration or constructor.
+src/Gui/TableGui.java:48:	Local variable 'jf' could be declared final
+src/Gui/TableGui.java:49:	Local variable 'pRight' could be declared final
+src/Gui/TableGui.java:55:	Local variable 'pLeft' could be declared final
+src/Gui/TableGui.java:57:	Local variable 'mb' could be declared final
+src/Gui/TableGui.java:58:	Local variable 'm' could be declared final
+src/Gui/TableGui.java:61:	Local variable 'jb' could be declared final
+src/Gui/TableGui.java:73:	Local variable 'bill' could be declared final
+src/Gui/TableGui.java:91:	Local variable 'remove' could be declared final
+src/Gui/TableGui.java:95:	Local variable 'jd' could be declared final
+src/Gui/TableGui.java:98:	Local variable 'cb' could be declared final
+src/Gui/TableGui.java:100:	Local variable 'm' could be declared final
+src/Gui/TableGui.java:106:	Parameter 'arg0' is not assigned and could be declared final
+src/Gui/TableGui.java:108:	Local variable 'ans' could be declared final
+src/Gui/TableGui.java:129:	Local variable 'pSouth' could be declared final
+src/Gui/TableGui.java:130:	Local variable 'var' could be declared final
+src/Gui/TableGui.java:134:	Local variable 'str' could be declared final
+src/Gui/TableGui.java:143:	Parameter 'e' is not assigned and could be declared final
+src/Gui/TableGui.java:148:	Parameter 'e' is not assigned and could be declared final
+src/Gui/TableGui.java:157:	Local variable 'dm' could be declared final
+src/Test.java:21:	Local variable 'primo' could be declared final
+src/Test.java:22:	Local variable 'secondo' could be declared final
+src/Test.java:23:	Local variable 'dolce' could be declared final
+src/Test.java:25:	Local variable 'm' could be declared final
+src/Test.java:43:	Local variable 'table1' could be declared final
+src/Test.java:44:	Local variable 'table2' could be declared final
+src/menu/MenuImpl.java:17:	Private field 'file' could be made final; it is only initialized in the declaration or constructor.
+src/menu/MenuImpl.java:18:	Private field 'menu' could be made final; it is only initialized in the declaration or constructor.
+src/menu/MenuImpl.java:31:	Local variable 'mi' could be declared final
+src/menu/MenuImpl.java:52:	Local variable 'm' could be declared final
+src/menu/MenuImpl.java:67:	Local variable 'm' could be declared final
+src/menu/MenuImpl.java:76:	Local variable 'lm' could be declared final
+src/menu/MenuImpl.java:103:	Local variable 'mi' could be declared final
+src/menu/MenuImpl.java:114:	Parameter 's' is not assigned and could be declared final
+src/menu/MenuImpl.java:115:	Local variable 'mi' could be declared final
+src/tables/Order.java:6:	Private field 'mi' could be made final; it is only initialized in the declaration or constructor.
+src/tables/TableImpl.java:45:	Private field 'result' could be made final; it is only initialized in the declaration or constructor.
+src/tables/TableImpl.java:46:	Private field 'm' could be made final; it is only initialized in the declaration or constructor.
+src/tables/TableImpl.java:60:	Local variable 'mi' could be declared final
+src/tables/TableImpl.java:62:	Local variable 'o' could be declared final
+src/tables/TableImpl.java:81:	Local variable 'o' could be declared final
+src/tables/TableImpl.java:91:	Local variable 'o' could be declared final
+src/tables/TableImpl.java:133:	Local variable 'is' could be declared final
+src/tables/TableImpl.java:134:	Local variable 'ps' could be declared final
+src/tables/TableImpl.java:135:	Local variable 'pj' could be declared final
+src/tables/TableImpl.java:136:	Local variable 'pdDoc' could be declared final
+src/tables/TableImpl.java:137:	Local variable 'pdfP' could be declared final
+src/tables/TableImpl.java:138:	Local variable 'doc' could be declared final
+src/tables/TableImpl.java:164:	Local variable 'o' could be declared final
+src/tables/TableImpl.java:184:	Local variable 's' could be declared final
+src/tables/TableImpl.java:185:	Local variable 'p' could be declared final
+src/tables/TableImpl.java:197:	Local variable 'name' could be declared final
+src/tables/TableImpl.java:225:	Local variable 'o' could be declared final
+
+Complex code: 0
+
+Concurrency issues: 0
+
+Testing issues: 6
+src/Test.java:19:	JUnit 4 tests that execute tests should use the @Test annotation
+src/Test.java:31:	Use assertSame(x, y) instead of assertTrue(x==y), or assertNotSame(x,y) vs assertFalse(x==y)
+src/Test.java:38:	Use assertSame(x, y) instead of assertTrue(x==y), or assertNotSame(x,y) vs assertFalse(x==y)
+src/Test.java:41:	JUnit 4 tests that execute tests should use the @Test annotation
+src/Test.java:52:	Use assertSame(x, y) instead of assertTrue(x==y), or assertNotSame(x,y) vs assertFalse(x==y)
+src/Test.java:53:	Use assertSame(x, y) instead of assertTrue(x==y), or assertNotSame(x,y) vs assertFalse(x==y)
+
+Android-specific issues: 0
+
+Javadoc issues: 0
+
+Bad indentation: 0
+
+Inconsistent spacing: 0
+
+Minor issues: 0
+
+Other errors: 20
+src/Gui/Lounge.java:95:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/Lounge.java:135:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/Lounge.java:179:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/Lounge.java:223:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:68:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:71:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:115:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:118:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:124:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:127:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:134:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuGui.java:179:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/MenuItemGui.java:42:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:69:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:81:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:83:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:85:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:116:	Avoid printStackTrace(); use a logger call instead.
+src/Gui/TableGui.java:123:	Avoid printStackTrace(); use a logger call instead.
+src/Test.java:16:	All classes and interfaces must belong to a named package
+
